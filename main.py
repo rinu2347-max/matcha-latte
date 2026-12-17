@@ -17,6 +17,7 @@ ENTRY = (
 
 def main() -> None:
     """Print the entry and save it for the grader."""
+    assert len(ENTRY) + 1 <= 500, "entry.txt must stay within 500 characters"
     print(ENTRY)
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
